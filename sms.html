@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+  body {
+    background-color: black;
+    color: white;
+    
+  }
+  
+  .dot {
+  display: flex;
+  gap: 5px;
+  font-size: 30px;
+  position: absolute;/* taille de l’emoji */
+}
+.dot span {
+  animation: bou 1s infinite alternate;
+}
+.dot span:nth-child(1) { animation-delay: 0s;}
+.dot span:nth-child(2) { animation-delay: 1s;}
+.dot span:nth-child(3) {animation-delay: 2s;}
+.dot span:nth-child(4) {animation-delay: 1.5s;}
+.dot span:nth-child(5) { animation-delay: 2.5s;}
+.dot span:nth-child(6) { animation-delay: 1s;}
+.dot span:nth-child(7) {animation-delay: 2.5s;}
+.dot span:nth-child(8) {animation-delay: 1s;}
+.dot span:nth-child(9){ animation-delay: 4s;}
+.dot span:nth-child(10) { animation-delay: 2s;}
+.dot span:nth-child(11) {animation-delay: 4.5;}
+.dot span:nth-child(12) { animation-delay: 3.7s;}
+
+
+
+@keyframes bou {
+  from { transform: translateY(0);}
+  to { transform: translateY(-15px);}
+}
+  
+    form {
+      display: flex;
+      background-color: violet;
+      width: 330px;
+      height: 300px;
+      margin-top: 200px;
+      margin-left: 10px;
+      border-radius: 10px;
+      display: block;
+      position: absolute;
+      
+      
+    }
+    .t {
+      text-align: center;
+      
+   
+    }
+    
+    
+
+  </style>
+</head>
+
+<body>
+  <form>
+    <div class="dot">
+      <span>L</span>
+      <span>O</span>
+      <span>A</span>
+      <span>R</span>
+      <span>D</span>
+      <span>🥷</span>
+      <span>I</span>
+      <span>T</span>
+      <span>A</span>
+      <span>C</span>
+      <span>H</span>
+      <span>I</span>
+    </div>
+    
+    <br></br>
+    <p class="ui"><strong>Salut poto comment ça vas c'est ton pote JoyServer 🫩, je tiens à te souhaiter une bonne journée des amoureux, mais pour moi ça reste une journée d'amitié, j'espère que tu vas offrir une magnifique cadeau 😏 à ta meuf🙂‍↕️</strong></p>
+  </form>
+</body>
+
+</html>
